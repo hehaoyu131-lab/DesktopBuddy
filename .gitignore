@@ -1,0 +1,17 @@
+# Local state and developer output
+UserData/
+.vs/
+bin/
+obj/
+test-results/
+*.exe
+*.dll
+*.pdb
+*.user
+*.suo
+*.log
+*.zip
+.env
+.env.*
+Thumbs.db
+.DS_Store

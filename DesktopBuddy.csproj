@@ -1,0 +1,14 @@
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup><Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration><OutputType>WinExe</OutputType><TargetFrameworkVersion>v4.8</TargetFrameworkVersion><AssemblyName>DesktopBuddy</AssemblyName><RootNamespace>DesktopBuddy</RootNamespace><OutputPath>bin\$(Configuration)\</OutputPath><ApplicationManifest>app.manifest</ApplicationManifest><AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects><LangVersion>5</LangVersion><Optimize>true</Optimize></PropertyGroup>
+  <ItemGroup><Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Drawing"/><Reference Include="System.Windows.Forms"/><Reference Include="System.Net.Http"/><Reference Include="System.Web.Extensions"/></ItemGroup>
+  <ItemGroup><Compile Include="src\*.cs"/><None Include="DesktopBuddy.exe.config"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None></ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="assets\models\cat.png"><LogicalName>DesktopBuddy.Models.cat.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="assets\models\dog.png"><LogicalName>DesktopBuddy.Models.dog.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="assets\models\rabbit.png"><LogicalName>DesktopBuddy.Models.rabbit.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="assets\models\bear.png"><LogicalName>DesktopBuddy.Models.bear.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="assets\models\boy.png"><LogicalName>DesktopBuddy.Models.boy.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="assets\models\girl.png"><LogicalName>DesktopBuddy.Models.girl.png</LogicalName></EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

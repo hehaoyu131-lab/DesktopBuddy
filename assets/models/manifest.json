@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "release": "1.6.0",
+  "renderer": "DesktopBuddy.CharacterRenderer",
+  "localOnly": true,
+  "models": [
+    {
+      "id": "cat",
+      "file": "cat.png",
+      "sha256": "B388DE6B63ACA055C855301DFE1CC67F121BF702B038766648B40E136FF939B6",
+      "source": "DesktopBuddy project artwork",
+      "embeddedResource": "DesktopBuddy.Models.cat.png",
+      "license": "MIT"
+    },
+    {
+      "id": "dog",
+      "file": "dog.png",
+      "sha256": "DB7479A05BEA43B5CACFF6E85BBA439D0026135AF0EBC6846B7FF932294A5697",
+      "source": "DesktopBuddy project artwork",
+      "embeddedResource": "DesktopBuddy.Models.dog.png",
+      "license": "MIT"
+    },
+    {
+      "id": "rabbit",
+      "file": "rabbit.png",
+      "sha256": "92963D118108A719B8745E108482D84C3D7CB4F1809FBF923E0F534B722C2CAA",
+      "source": "DesktopBuddy project artwork",
+      "embeddedResource": "DesktopBuddy.Models.rabbit.png",
+      "license": "MIT"
+    },
+    {
+      "id": "bear",
+      "file": "bear.png",
+      "sha256": "3E7BC8EAA8423BAAF97A5EDB3962AF838E600C9930D8D87842066444365F7EBA",
+      "source": "DesktopBuddy project artwork",
+      "embeddedResource": "DesktopBuddy.Models.bear.png",
+      "license": "MIT"
+    },
+    {
+      "id": "boy",
+      "file": "boy.png",
+      "sha256": "6D08BD9459D7E6D795F46E480D50E4F87CCBFB680844BE45E78D6ED95B65F8B2",
+      "source": "DesktopBuddy project artwork",
+      "embeddedResource": "DesktopBuddy.Models.boy.png",
+      "license": "MIT"
+    },
+    {
+      "id": "girl",
+      "file": "girl.png",
+      "sha256": "9D6084D5E09F5E20CCC71CBF30741C904234AC7A4CF39DAD7B1CCA304692D22F",
+      "source": "DesktopBuddy project artwork",
+      "embeddedResource": "DesktopBuddy.Models.girl.png",
+      "license": "MIT"
+    }
+  ]
+}
